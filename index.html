@@ -116,8 +116,10 @@
       <div class="card">
         <img class="thumb" src="${b.vorschau}" alt="${b.titel}" loading="lazy">
         ${b.titel === "Test"
+          //Test (selber Tab)
           ? `<a class="txt" href="${b.turl1}" rel="noopener"><h2>${b.titel}</h2><p>${b.text}</p></a>`
-          : `<a class="txt" href="${b.url1}" rel="noopener"><h2>${b.titel}</h2><p>${b.text}</p></a>`}
+          //Casual (neuer Tab)
+          : `<a class="txt" href="${b.url1}" target="_blank" rel="noopener"><h2>${b.titel}</h2><p>${b.text}</p></a>`}
         <div class="links">
           ${b.titel === "Test"
             //Test (selber Tab)
